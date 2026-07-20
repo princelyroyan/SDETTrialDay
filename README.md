@@ -1,5 +1,5 @@
 
-# Welcome to the Cinemo trial day!
+# Welcome to the Trial day!
 Below is a how-to guide to get the trial day set up as well as the 2 tasks that you need to complete for today.
 
 #### _*Notes*_:
